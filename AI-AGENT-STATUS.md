@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~437 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Add openboard integration probe (binary/pkg-config/desktop detection) (52 minutes ago)
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (8 minutes ago)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: OpenBoard whiteboard
+Inspired by: Debian openboard
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.
