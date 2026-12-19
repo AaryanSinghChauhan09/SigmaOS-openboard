@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openboard-maintenance
-description: Maintain SigmaOS-openboard (system): OpenBoard interactive whiteboard integration for SigmaOS
+description: "Maintain SigmaOS-openboard (system): OpenBoard interactive whiteboard integration for SigmaOS"
 ---
 
 # SigmaOS-openboard Maintenance & Parity Skill
