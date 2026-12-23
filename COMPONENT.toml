@@ -3,6 +3,7 @@ name = "SigmaOS-openboard"
 version = "0.1.0"
 category = "tools"
 description = "OpenBoard interactive whiteboard integration for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
